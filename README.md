@@ -1,10 +1,10 @@
 # Altin Kukaj
 
-*Full-Stack Developer · Next.js & TypeScript*
+*Full-Stack Developer · Just Another Larper*
 
 ---
 
-Full-Stack Developer with 4+ years building production web and mobile applications. Focused on Next.js, React, React Native, TypeScript, and modern tooling - from UI and animations to backend, databases, and payments.
+Full-Stack Developer with 4+ years building production web and mobile applications. 
 
 ### Links
 
