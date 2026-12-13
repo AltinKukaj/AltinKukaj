@@ -1,6 +1,6 @@
 # Altin Kukaj
 
-*Full-Stack Developer · Just Another Larper*
+*Full-Stack Developer · Just Another Dev*
 
 ---
 
